@@ -1,0 +1,21 @@
+# Dépendances 
+node_modules/
+
+# Fichiers compilés
+dist/
+coverage/
+*.tsbuildinfo
+
+#Secrets et configuration locale (jamais sur GitHub)
+.env 
+.env.*
+!.env.example
+
+#Systèmes et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Journaux
+*.log
